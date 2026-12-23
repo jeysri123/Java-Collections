@@ -2,7 +2,6 @@ package list.arraylist;
 
 import java.util.ArrayList;
 import java.util.Arrays;
-//import java.util.Collection;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.Iterator;
@@ -73,11 +72,6 @@ public class ArrayListPractice {
 		       System.out.println(interobj.next());
 		
 		}
-		
-		
-		
-		
-		
 		
         List<Integer> Number=new ArrayList<>(Arrays.asList(1,2,3));
 		
